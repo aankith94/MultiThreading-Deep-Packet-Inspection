@@ -1,0 +1,15 @@
+.vs/
+build/
+out/
+*.o
+*.obj
+*.exe
+*.pcap
+!test_dpi.pcap
+report.json
+output.pcap
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CHANGES.md
